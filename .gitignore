@@ -1,0 +1,15 @@
+# Database files
+todostore.db
+mytodos.db
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
